@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T13:57:38.122Z",
-  "dataFetchedAt": "2026-11-30T13:57:37.931Z",
+  "generatedAt": "2026-12-01T21:28:46.960Z",
+  "dataFetchedAt": "2026-12-01T21:28:46.754Z",
   "server": "Global (EN)",
   "source": {
     "name": "GameTora",
@@ -10,20 +10,20 @@
       {
         "key": "skills",
         "file": "skills.json",
-        "contentHash": "c5342054",
-        "sourceUrl": "https://gametora.com/data/umamusume/skills.c5342054.json"
+        "contentHash": "e712b5d9",
+        "sourceUrl": "https://gametora.com/data/umamusume/skills.e712b5d9.json"
       },
       {
         "key": "characters",
         "file": "characters.json",
-        "contentHash": "841b493c",
-        "sourceUrl": "https://gametora.com/data/umamusume/characters.841b493c.json"
+        "contentHash": "15c8fadf",
+        "sourceUrl": "https://gametora.com/data/umamusume/characters.15c8fadf.json"
       },
       {
         "key": "character-cards",
         "file": "character-cards.json",
-        "contentHash": "f458678b",
-        "sourceUrl": "https://gametora.com/data/umamusume/character-cards.f458678b.json"
+        "contentHash": "5c981481",
+        "sourceUrl": "https://gametora.com/data/umamusume/character-cards.5c981481.json"
       },
       {
         "key": "racetracks",
@@ -65,17 +65,17 @@
   },
   "counts": {
     "courses": 119,
-    "skills": 701,
+    "skills": 954,
     "characters": 116,
     "conditions": 146,
     "excludedCourses": 19,
-    "excludedSkills": 1391,
+    "excludedSkills": 1140,
     "excludedCharacters": 160,
     "excludedNegativeSkills": 50,
     "championsMeetingPresets": 48,
     "upcomingChampionsMeetings": 26,
-    "inheritedUniqueSkills": 116,
-    "skillsUsingGlobalOverride": 92,
+    "inheritedUniqueSkills": 118,
+    "skillsUsingGlobalOverride": 127,
     "charactersWithGameToraUrl": 116,
     "skillsWithGameToraUrl": 249,
     "rejected": 0
@@ -171,7 +171,7 @@
       }
     ]
   },
-  "evolutionSkillsAvailableOnGlobal": false,
+  "evolutionSkillsAvailableOnGlobal": true,
   "notes": [
     "Global availability for skills comes from GameTora's per-server `unreleased` list.",
     "Global availability for characters comes from the `release_en` field on the character card.",
@@ -181,6 +181,6 @@
     "Skill values come from GameTora's per-server `loc.en` block where one exists, so Global keeps its own balance when Japan has been rebalanced (e.g. Certain Victory).",
     "Each unique skill also ships its inheritable copy as a separate 200 SP skill with its own (usually weaker) values.",
     "GameTora publishes no per-skill page, so only unique skills carry a link (to the owning character card page).",
-    "No evolution skill is released on Global yet, so character scores currently contain the unique skill only."
+    "Evolution skills are live on Global and are included in rankings."
   ]
 }
