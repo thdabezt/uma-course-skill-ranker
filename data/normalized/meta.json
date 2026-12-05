@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-04T04:31:32.763Z",
-  "dataFetchedAt": "2026-12-04T04:31:32.501Z",
+  "generatedAt": "2026-12-05T12:13:52.644Z",
+  "dataFetchedAt": "2026-12-05T12:13:52.385Z",
   "server": "Global (EN)",
   "source": {
     "name": "GameTora",
@@ -10,20 +10,20 @@
       {
         "key": "skills",
         "file": "skills.json",
-        "contentHash": "33292c7e",
-        "sourceUrl": "https://gametora.com/data/umamusume/skills.33292c7e.json"
+        "contentHash": "f2ab2c39",
+        "sourceUrl": "https://gametora.com/data/umamusume/skills.f2ab2c39.json"
       },
       {
         "key": "characters",
         "file": "characters.json",
-        "contentHash": "b97c0653",
-        "sourceUrl": "https://gametora.com/data/umamusume/characters.b97c0653.json"
+        "contentHash": "45660fb9",
+        "sourceUrl": "https://gametora.com/data/umamusume/characters.45660fb9.json"
       },
       {
         "key": "character-cards",
         "file": "character-cards.json",
-        "contentHash": "01411a77",
-        "sourceUrl": "https://gametora.com/data/umamusume/character-cards.01411a77.json"
+        "contentHash": "d03a4582",
+        "sourceUrl": "https://gametora.com/data/umamusume/character-cards.d03a4582.json"
       },
       {
         "key": "racetracks",
