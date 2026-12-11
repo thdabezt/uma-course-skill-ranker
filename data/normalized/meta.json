@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-10T18:31:13.413Z",
-  "dataFetchedAt": "2026-12-10T18:31:13.151Z",
+  "generatedAt": "2026-12-11T19:48:44.229Z",
+  "dataFetchedAt": "2026-12-11T19:48:43.964Z",
   "server": "Global (EN)",
   "source": {
     "name": "GameTora",
@@ -10,14 +10,14 @@
       {
         "key": "skills",
         "file": "skills.json",
-        "contentHash": "f2ab2c39",
-        "sourceUrl": "https://gametora.com/data/umamusume/skills.f2ab2c39.json"
+        "contentHash": "63bece3c",
+        "sourceUrl": "https://gametora.com/data/umamusume/skills.63bece3c.json"
       },
       {
         "key": "characters",
         "file": "characters.json",
-        "contentHash": "45660fb9",
-        "sourceUrl": "https://gametora.com/data/umamusume/characters.45660fb9.json"
+        "contentHash": "1bcadb36",
+        "sourceUrl": "https://gametora.com/data/umamusume/characters.1bcadb36.json"
       },
       {
         "key": "character-cards",
