@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T09:32:37.188Z",
-  "dataFetchedAt": "2026-12-20T09:32:37.020Z",
+  "generatedAt": "2026-12-21T10:51:09.576Z",
+  "dataFetchedAt": "2026-12-21T10:51:09.425Z",
   "server": "Global (EN)",
   "source": {
     "name": "GameTora",
@@ -10,20 +10,20 @@
       {
         "key": "skills",
         "file": "skills.json",
-        "contentHash": "e2cf4eb1",
-        "sourceUrl": "https://gametora.com/data/umamusume/skills.e2cf4eb1.json"
+        "contentHash": "da07981b",
+        "sourceUrl": "https://gametora.com/data/umamusume/skills.da07981b.json"
       },
       {
         "key": "characters",
         "file": "characters.json",
-        "contentHash": "bb50e899",
-        "sourceUrl": "https://gametora.com/data/umamusume/characters.bb50e899.json"
+        "contentHash": "1a31f9f4",
+        "sourceUrl": "https://gametora.com/data/umamusume/characters.1a31f9f4.json"
       },
       {
         "key": "character-cards",
         "file": "character-cards.json",
-        "contentHash": "e827e676",
-        "sourceUrl": "https://gametora.com/data/umamusume/character-cards.e827e676.json"
+        "contentHash": "30dc5de8",
+        "sourceUrl": "https://gametora.com/data/umamusume/character-cards.30dc5de8.json"
       },
       {
         "key": "racetracks",
@@ -40,8 +40,8 @@
       {
         "key": "races",
         "file": "races.json",
-        "contentHash": "51478888",
-        "sourceUrl": "https://gametora.com/data/umamusume/races.51478888.json"
+        "contentHash": "0f471fb6",
+        "sourceUrl": "https://gametora.com/data/umamusume/races.0f471fb6.json"
       },
       {
         "key": "en/events/champions-meeting",
@@ -65,19 +65,19 @@
   },
   "counts": {
     "courses": 119,
-    "skills": 961,
-    "characters": 119,
+    "skills": 967,
+    "characters": 120,
     "conditions": 146,
     "excludedCourses": 19,
-    "excludedSkills": 1134,
-    "excludedCharacters": 157,
+    "excludedSkills": 1129,
+    "excludedCharacters": 156,
     "excludedNegativeSkills": 50,
     "championsMeetingPresets": 48,
     "upcomingChampionsMeetings": 25,
-    "inheritedUniqueSkills": 119,
-    "skillsUsingGlobalOverride": 128,
-    "charactersWithGameToraUrl": 119,
-    "skillsWithGameToraUrl": 256,
+    "inheritedUniqueSkills": 120,
+    "skillsUsingGlobalOverride": 131,
+    "charactersWithGameToraUrl": 120,
+    "skillsWithGameToraUrl": 258,
     "rejected": 0
   },
   "courseAudit": {
