@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T11:50:32.273Z",
-  "dataFetchedAt": "2026-12-28T11:50:32.091Z",
+  "generatedAt": "2026-12-29T11:17:55.656Z",
+  "dataFetchedAt": "2026-12-29T11:17:55.487Z",
   "server": "Global (EN)",
   "source": {
     "name": "GameTora",
@@ -10,8 +10,8 @@
       {
         "key": "skills",
         "file": "skills.json",
-        "contentHash": "203af21b",
-        "sourceUrl": "https://gametora.com/data/umamusume/skills.203af21b.json"
+        "contentHash": "dd846bf0",
+        "sourceUrl": "https://gametora.com/data/umamusume/skills.dd846bf0.json"
       },
       {
         "key": "characters",
@@ -22,8 +22,8 @@
       {
         "key": "character-cards",
         "file": "character-cards.json",
-        "contentHash": "2b9a4275",
-        "sourceUrl": "https://gametora.com/data/umamusume/character-cards.2b9a4275.json"
+        "contentHash": "f0d46734",
+        "sourceUrl": "https://gametora.com/data/umamusume/character-cards.f0d46734.json"
       },
       {
         "key": "racetracks",
@@ -52,8 +52,8 @@
       {
         "key": "events/champions-meeting",
         "file": "champions-meeting-jp.json",
-        "contentHash": "50c067a2",
-        "sourceUrl": "https://gametora.com/data/umamusume/events/champions-meeting.50c067a2.json"
+        "contentHash": "47e9834a",
+        "sourceUrl": "https://gametora.com/data/umamusume/events/champions-meeting.47e9834a.json"
       },
       {
         "key": "static/skill_conditions",
@@ -69,11 +69,11 @@
     "characters": 122,
     "conditions": 146,
     "excludedCourses": 19,
-    "excludedSkills": 1121,
-    "excludedCharacters": 154,
+    "excludedSkills": 1138,
+    "excludedCharacters": 156,
     "excludedNegativeSkills": 50,
-    "championsMeetingPresets": 48,
-    "upcomingChampionsMeetings": 25,
+    "championsMeetingPresets": 49,
+    "upcomingChampionsMeetings": 26,
     "inheritedUniqueSkills": 122,
     "skillsUsingGlobalOverride": 134,
     "charactersWithGameToraUrl": 122,
